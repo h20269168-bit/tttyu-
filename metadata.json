@@ -1,0 +1,6 @@
+{
+  "name": "장수빈 우주 포트폴리오",
+  "description": "우주를 배경으로 장수빈이라는 한 사람의 탄생, 성장, 성격, 미래를 그리는 프리미엄 인터랙티브 포트폴리오 웹사이트.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
